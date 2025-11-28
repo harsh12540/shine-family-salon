@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* Define some CSS variables for consistent styling */
+:root {
+  --primary-color: #ff6600;         /* Accent color (buttons, highlights) */
+  --secondary-color: #f5ebdf;       /* Soft background for sections */
+  --background-color: #fefaf0;      /* Main page background */
+  --text-color: #333333;            /* Default text color */
+  --max-content-width: 1200px;      /* For centering large sections */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+/* Utility container to center wide sections */
+.container {
+  max-width: var(--max-content-width);
+  margin: 0 auto;
+  padding: 0 1rem;
+}

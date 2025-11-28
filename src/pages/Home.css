@@ -1,0 +1,159 @@
+.home-container {
+    /* Use container to center content if needed */
+    width: 100%;
+    margin: 0 auto;
+  }
+  
+  /* ------------------- */
+  /* Hero Section        */
+  /* ------------------- */
+  .hero-section {
+    position: relative;
+    height: 60vh;
+    /* Replace with your spa/candles image. The linear-gradient 
+       darkens the image slightly for better text contrast. */
+    background: 
+      linear-gradient(rgba(250, 47, 47, 0.3), rgba(0, 0, 0, 0.5)),
+      url("../assets/hero.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+  }
+  
+  .hero-content {
+    text-align: center;
+    max-width: 600px;
+    padding: 1rem;
+  }
+  
+  .hero-content h1 {
+    font-size: 2.3rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+  
+  .hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .explore-btn {
+    padding: 0.75rem 1.5rem;
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 4px;
+    transition: background-color 0.2s ease-in-out;
+  }
+  
+  .explore-btn:hover {
+    background-color: #e65500;
+  }
+  
+  /* ------------------- */
+  /* Services Section    */
+  /* ------------------- */
+  .services-section {
+    padding: 3rem 1rem;
+    text-align: center;
+  }
+  
+  .services-section h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    font-weight: 600;
+  }
+  
+  .services-cards {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap; /* allows wrapping on smaller screens */
+    max-width: var(--max-content-width);
+    margin: 0 auto; /* center the card group */
+  }
+  
+  .service-card {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 1rem;
+    width: 260px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  .service-card:hover {
+    transform: translateY(-3px);
+  }
+  
+  .service-card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+  }
+  
+  .service-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+  }
+  
+  .service-card p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+  
+  /* ------------------- */
+  /* Footer Section      */
+  /* ------------------- */
+  .footer-section {
+    background-color: var(--secondary-color);
+    display: flex;
+    justify-content: center; /* center all columns horizontally */
+    gap: 2rem;
+    padding: 2rem;
+    margin-top: 2rem;
+  }
+  
+  .footer-section > div {
+    flex: 1;
+    max-width: 250px;
+    text-align: center; /* center text inside each footer column */
+  }
+  
+  .footer-section h4 {
+    margin-bottom: 1rem;
+    font-weight: 600;
+  }
+  
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-section li {
+    margin-bottom: 0.5rem;
+  }
+  
+  /* ------------------- */
+  /* Responsive          */
+  /* ------------------- */
+  @media (max-width: 992px) {
+    .hero-section {
+      height: 50vh;
+    }
+  
+    .footer-section {
+      flex-direction: column;
+    }
+  
+    .footer-section > div {
+      margin-right: 0;
+      margin-bottom: 1.5rem;
+    }
+  }
+  
+  

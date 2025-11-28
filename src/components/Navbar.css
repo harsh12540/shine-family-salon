@@ -1,0 +1,42 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    background-color: var(--secondary-color);
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  }
+  
+  /* 
+     Logo on the left, nav links in the center:
+     - The .navbar-logo container takes up one flex unit
+     - The .navbar-links container also takes up one flex unit
+     - .navbar-links is then centered horizontally
+  */
+  .navbar-logo {
+    flex: 1;
+  }
+  
+  .logo-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--text-color);
+  }
+  
+  .logo-img {
+    height: 40px;
+    margin-right: 0.5rem;
+  }
+  
+  .logo-text {
+    font-weight: 600;
+    font-size: 1.2rem;
+  }
+  
+  .navbar-links {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+  

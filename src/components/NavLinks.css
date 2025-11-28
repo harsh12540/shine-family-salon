@@ -1,0 +1,17 @@
+.nav-link {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 400;
+    transition: color 0.2s ease-in-out;
+  }
+  
+  .nav-link:hover {
+    color: var(--primary-color);
+  }
+  
+  /* Highlight the active link */
+  .nav-link.active {
+    font-weight: 600;
+    color: var(--primary-color);
+  }
+  

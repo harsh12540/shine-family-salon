@@ -1,0 +1,121 @@
+/* src/pages/About.css */
+
+.about-page {
+    font-family: "Poppins", sans-serif; /* or your preferred font */
+    background-color: #fefaf0; /* soft background, adjust as needed */
+  }
+  
+  /* --------------------- */
+  /* Hero / Banner Section */
+  /* --------------------- */
+  .about-hero {
+    position: relative;
+    height: 40vh;
+    background:
+      linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)),
+      url("../assets/about.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+  }
+  
+  .about-hero-content {
+    text-align: center;
+  }
+  
+  .about-hero-content h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+  
+  .about-hero-content p {
+    font-size: 1.2rem;
+  }
+  
+  /* --------------------- */
+  /* Main Container        */
+  /* --------------------- */
+  .about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+  }
+  
+  /* Story, Mission, Team sections */
+  .about-story,
+  .about-mission,
+  .about-team {
+    margin-bottom: 2rem;
+  }
+  
+  .about-story h2,
+  .about-mission h2,
+  .about-team h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #333;
+    font-weight: 600;
+  }
+  
+  .about-story p,
+  .about-mission p {
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 1rem;
+  }
+  
+  /* --------------------- */
+  /* Team Grid             */
+  /* --------------------- */
+  .team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    margin-top: 1rem;
+  }
+  
+  .team-member {
+    text-align: center;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  
+  .team-member img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+  }
+  
+  .team-member h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+    font-weight: 600;
+  }
+  
+  .team-member p {
+    font-size: 0.95rem;
+    color: #666;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .about-hero {
+      height: 30vh;
+    }
+  
+    .about-hero-content h1 {
+      font-size: 2rem;
+    }
+  
+    .about-hero-content p {
+      font-size: 1rem;
+    }
+  }
+  

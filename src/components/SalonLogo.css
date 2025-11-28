@@ -1,0 +1,20 @@
+/* src/components/SalonLogo.css */
+
+.salon-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem; /* space between icon and text */
+  }
+  
+  .salon-logo svg {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .logo-text {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #333;
+  }
+  
